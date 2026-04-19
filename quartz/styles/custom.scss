@@ -1,0 +1,67 @@
+@use "./base.scss";
+
+// ajustes CSS minimos del sistema
+
+:root {
+  --content-max-width: 72ch;
+}
+
+body {
+  line-height: 1.7;
+}
+
+.page .center {
+  max-width: var(--content-max-width);
+}
+
+.page .center article {
+  max-width: 100%;
+}
+
+.page article p,
+.page article li {
+  line-height: 1.75;
+}
+
+.page article p+p,
+.page article ul+p,
+.page article ol+p {
+  margin-top: 1rem;
+}
+
+.page article pre,
+.page article code {
+  font-size: 0.95em;
+}
+
+.page a {
+  transition: none;
+}
+
+.page a:hover {
+  text-decoration: underline;
+}
+
+.graph {
+  display: block;
+}
+
+.graph>.graph-outer {
+  border-color: var(--lightgray);
+  background-color: var(--light);
+}
+
+.backlinks {
+  border-top: 1px solid var(--lightgray);
+  padding-top: 1rem;
+}
+
+footer {
+  border-top: 1px solid var(--lightgray);
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+footer ul {
+  display: none;
+}
